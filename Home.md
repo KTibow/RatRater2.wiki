@@ -1,0 +1,1 @@
+The RatRater wiki is being used to explain what different flags mean. Check out the sidebar.
