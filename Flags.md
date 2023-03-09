@@ -3,9 +3,11 @@ func_111286_b gets your session ID. func_148254_d gets your session token. The s
 When you join a server, you prove you're you without giving away your session token, and popular mods use the same functionality to not give away your session token.
 Popular mods often still get your session token in order to make the Mojang call, so they'll get flagged for this, but I've heard that they could also use a built-in function that logs into a server. And rats can also just give away your session token, so they can log in to your account.
 
-This flag trips when one of the functions mentioned is literally in the code.
+This flag trips on `func_111286_b` and `func_148254_d`
 # IP addresses
 First, what is an IP address? Just an identifier for your internet connection, your Internet Protocol address. It resets every time your router reboots, it might be shared with someone else's internet, and only gives a vague sense of location. Live Overflow has a [good video about this](https://www.youtube.com/watch?v=MS7WRuzNYDc).  
 Ratters like to collect your IP address anyway, and it does tell them where you are (probably within a US state's size). It's not definitely a rat if it gets it though, as Pizza gets your IP address as a joke whenever you fail a puzzle.
 
-TODO: this part
+This flag trips on multiple strings, mainly the names/urls of IP checker services.
+# File access
+This is a vaguer flag, and it mostly is here to preserve RatRater compatibility. TODO: actually fill in this part
