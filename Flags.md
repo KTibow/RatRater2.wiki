@@ -6,7 +6,7 @@ Popular mods often still get your session token in order to make the Mojang call
 This flag trips on `func_111286_b` and `func_148254_d`
 # IP addresses
 First, what is an IP address? Just an identifier for your internet connection, your Internet Protocol address. It resets every time your router reboots, it might be shared with someone else's internet, and only gives a vague sense of location. Live Overflow has a [good video about this](https://www.youtube.com/watch?v=MS7WRuzNYDc).  
-Ratters like to collect your IP address anyway, and it does tell them where you are (probably within a US state's size). It's not definitely a rat if it gets it though, as Pizza gets your IP address as a joke whenever you fail a puzzle.
+Ratters like to collect your IP address anyway, and it does tell them where you are (probably within a US state's size). A mod that gets your IP address might not be a rat though, as Pizza gets your IP address as a joke whenever you fail a puzzle.
 
 This flag trips on multiple strings, mainly the names/urls of IP checker services.
 # File access
