@@ -10,4 +10,11 @@ Ratters like to collect your IP address anyway, and it does tell them where you 
 
 This flag trips on multiple strings, mainly the names/urls of IP checker services.
 # File access
-This is a vaguer flag, and it mostly is here to preserve RatRater compatibility. TODO: actually fill in this part
+Often rats will try to exfiltrate extra data, like passwords. This flag trips on the strings:
+- `\Google\Chrome\User Data\Default`
+- `essential/microsoft_accounts.json`
+- `.lunarclient/settings/game/accounts.json`
+- `.feather/accounts.json`
+
+# Skidfuscator warning
+Skidfuscator, an obfuscator, has a system where if it detects it's obfuscating something that tries to exfiltrate stuff, it inserts a warning into the jar (`Skidfuscator Anti-Abuse`). This flag trips on that. You can investigate it in the file browser.
