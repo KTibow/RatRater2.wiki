@@ -1,5 +1,5 @@
-# func_111286_b / func_148254_d
-func_111286_b gets your session ID. func_148254_d gets your session token. The session ID is just `token:[session token]:[player uuid]`.  
+# func_111286_b / func_148254_d / field_148258_c
+func_111286_b gets your session ID. func_148254_d / field_148258_c gets your session token. The session ID is just `token:[session token]:[player uuid]`.  
 When you join a server, you prove you're you without giving away your session token, and popular mods use the same functionality to not give away your session token.  
 Popular mods often still get your session token in order to make the Mojang call, so they'll get flagged for this, but I've heard that they could also use a built-in function that logs into a server. And rats can also just give away your session token, so they can log in to your account.
 
